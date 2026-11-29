@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-11-29T10:13:05.561731+00:00",
-  "duration_seconds": 21.51,
+  "last_run": "2026-11-29T20:24:40.951785+00:00",
+  "duration_seconds": 8.47,
   "config": {
     "config_file": "config/feeds.json",
     "timeout_seconds": 10,
@@ -14,19 +14,19 @@
     "feeds": 38,
     "feeds_ok": 33,
     "feeds_failed": 5,
-    "articles": 631
+    "articles": 639
   },
   "categories": {
-    "gaming": 54,
-    "movies": 42,
-    "india": 98,
-    "world": 125,
-    "entertainment": 52,
-    "business": 50,
-    "sports": 47,
-    "music": 43,
+    "world": 130,
     "tech": 70,
-    "science": 50
+    "entertainment": 52,
+    "india": 99,
+    "movies": 42,
+    "science": 50,
+    "music": 45,
+    "business": 49,
+    "sports": 48,
+    "gaming": 54
   },
   "sources": [
     {
@@ -36,7 +36,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 21,
+      "articles": 25,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 22,
+      "articles": 23,
       "error": null
     },
     {
@@ -106,7 +106,7 @@
       "category": "india",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 24,
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "category": "business",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 24,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "category": "sports",
       "ok": true,
       "http_status": 200,
-      "articles": 22,
+      "articles": 23,
       "error": null
     },
     {
@@ -306,7 +306,7 @@
       "category": "music",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 25,
       "error": null
     },
     {
@@ -465,73 +465,66 @@
   "trending_keywords": [
     {
       "word": "india",
-      "count": 40
-    },
-    {
-      "word": "black",
-      "count": 22
-    },
-    {
-      "word": "friday",
-      "count": 21
+      "count": 41
     },
     {
       "word": "delimitation",
-      "count": 17
+      "count": 21
+    },
+    {
+      "word": "love",
+      "count": 21
+    },
+    {
+      "word": "black",
+      "count": 18
     },
     {
       "word": "game",
       "count": 17
     },
     {
-      "word": "world",
+      "word": "friday",
+      "count": 15
+    },
+    {
+      "word": "mike",
+      "count": 15
+    },
+    {
+      "word": "film",
       "count": 14
+    },
+    {
+      "word": "right",
+      "count": 14
+    },
+    {
+      "word": "spain",
+      "count": 14
+    },
+    {
+      "word": "beach",
+      "count": 13
     },
     {
       "word": "election",
       "count": 13
     },
     {
-      "word": "love",
+      "word": "world",
       "count": 13
-    },
-    {
-      "word": "time",
-      "count": 13
-    },
-    {
-      "word": "back",
-      "count": 12
-    },
-    {
-      "word": "movie",
-      "count": 12
-    },
-    {
-      "word": "right",
-      "count": 12
     },
     {
       "word": "years",
+      "count": 13
+    },
+    {
+      "word": "boys",
       "count": 12
-    },
-    {
-      "word": "bill",
-      "count": 11
-    },
-    {
-      "word": "mike",
-      "count": 11
     }
   ],
   "history": [
-    {
-      "last_run": "2026-11-18T17:11:03.759831+00:00",
-      "duration_seconds": 17.26,
-      "feeds_ok": 35,
-      "feeds_failed": 3,
-      "articles": 692
-    },
     {
       "last_run": "2026-11-19T00:15:44.454789+00:00",
       "duration_seconds": 8.08,
@@ -734,6 +727,13 @@
       "feeds_ok": 33,
       "feeds_failed": 5,
       "articles": 631
+    },
+    {
+      "last_run": "2026-11-29T20:24:40.951785+00:00",
+      "duration_seconds": 8.47,
+      "feeds_ok": 33,
+      "feeds_failed": 5,
+      "articles": 639
     }
   ]
 }
