@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-01T06:42:42.874657+00:00",
-  "duration_seconds": 7.74,
+  "last_run": "2026-12-02T05:41:12.739222+00:00",
+  "duration_seconds": 6.57,
   "config": {
     "config_file": "config/feeds.json",
     "timeout_seconds": 10,
@@ -12,21 +12,21 @@
   },
   "totals": {
     "feeds": 38,
-    "feeds_ok": 33,
-    "feeds_failed": 5,
-    "articles": 641
+    "feeds_ok": 32,
+    "feeds_failed": 6,
+    "articles": 618
   },
   "categories": {
-    "world": 128,
-    "india": 99,
-    "business": 49,
-    "movies": 42,
     "entertainment": 60,
+    "movies": 42,
+    "india": 97,
+    "world": 129,
+    "gaming": 53,
+    "business": 50,
+    "science": 50,
     "tech": 70,
-    "gaming": 55,
-    "sports": 48,
-    "music": 40,
-    "science": 50
+    "music": 20,
+    "sports": 47
   },
   "sources": [
     {
@@ -36,7 +36,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 22,
+      "articles": 25,
       "error": null
     },
     {
@@ -66,7 +66,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 8,
+      "articles": 7,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 22,
       "error": null
     },
     {
@@ -106,7 +106,7 @@
       "category": "india",
       "ok": true,
       "http_status": 200,
-      "articles": 24,
+      "articles": 22,
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "category": "business",
       "ok": true,
       "http_status": 200,
-      "articles": 24,
+      "articles": 25,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "category": "sports",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 22,
       "error": null
     },
     {
@@ -276,7 +276,7 @@
       "category": "gaming",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 23,
       "error": null
     },
     {
@@ -304,10 +304,10 @@
       "name": "Google News (Music India)",
       "url": "https://news.google.com/rss/headlines/section/topic/MUSIC?hl=en-IN&gl=IN&ceid=IN:en",
       "category": "music",
-      "ok": true,
-      "http_status": 200,
-      "articles": 20,
-      "error": null
+      "ok": false,
+      "http_status": 429,
+      "articles": 0,
+      "error": "HTTP 429"
     },
     {
       "slug": "variety",
@@ -452,6 +452,16 @@
       "error": "ValueError: response body is empty -- upstream sent no feed (bot mitigation returns a 2xx with zero bytes)"
     },
     {
+      "slug": "google-music-india",
+      "name": "Google News (Music India)",
+      "url": "https://news.google.com/rss/headlines/section/topic/MUSIC?hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "music",
+      "ok": false,
+      "http_status": 429,
+      "articles": 0,
+      "error": "HTTP 429"
+    },
+    {
       "slug": "indian-express-ent",
       "name": "The Indian Express (Entertainment)",
       "url": "https://indianexpress.com/section/entertainment/feed/",
@@ -465,73 +475,66 @@
   "trending_keywords": [
     {
       "word": "india",
-      "count": 31
-    },
-    {
-      "word": "cyber",
-      "count": 20
-    },
-    {
-      "word": "monday",
-      "count": 20
-    },
-    {
-      "word": "back",
-      "count": 17
-    },
-    {
-      "word": "gaming",
-      "count": 14
-    },
-    {
-      "word": "years",
-      "count": 14
-    },
-    {
-      "word": "china",
-      "count": 13
-    },
-    {
-      "word": "december",
-      "count": 13
-    },
-    {
-      "word": "spain",
-      "count": 13
-    },
-    {
-      "word": "series",
-      "count": 12
-    },
-    {
-      "word": "world",
-      "count": 12
-    },
-    {
-      "word": "year",
-      "count": 12
-    },
-    {
-      "word": "bill",
-      "count": 11
+      "count": 33
     },
     {
       "word": "delimitation",
+      "count": 18
+    },
+    {
+      "word": "trump",
+      "count": 18
+    },
+    {
+      "word": "game",
+      "count": 16
+    },
+    {
+      "word": "huang",
+      "count": 16
+    },
+    {
+      "word": "buffett",
+      "count": 14
+    },
+    {
+      "word": "nvidia",
+      "count": 14
+    },
+    {
+      "word": "warren",
+      "count": 13
+    },
+    {
+      "word": "years",
+      "count": 13
+    },
+    {
+      "word": "bill",
+      "count": 12
+    },
+    {
+      "word": "china",
       "count": 11
     },
     {
-      "word": "film",
+      "word": "dead",
+      "count": 11
+    },
+    {
+      "word": "indian",
+      "count": 11
+    },
+    {
+      "word": "jensen",
+      "count": 11
+    },
+    {
+      "word": "michael",
       "count": 11
     }
   ],
   "history": [
-    {
-      "last_run": "2026-11-20T03:02:12.231152+00:00",
-      "duration_seconds": 26.04,
-      "feeds_ok": 31,
-      "feeds_failed": 7,
-      "articles": 599
-    },
     {
       "last_run": "2026-11-20T12:44:36.172997+00:00",
       "duration_seconds": 8.1,
@@ -734,6 +737,13 @@
       "feeds_ok": 33,
       "feeds_failed": 5,
       "articles": 641
+    },
+    {
+      "last_run": "2026-12-02T05:41:12.739222+00:00",
+      "duration_seconds": 6.57,
+      "feeds_ok": 32,
+      "feeds_failed": 6,
+      "articles": 618
     }
   ]
 }
