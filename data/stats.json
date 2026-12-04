@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-04T06:49:38.160616+00:00",
-  "duration_seconds": 8.17,
+  "last_run": "2026-12-04T16:54:31.890011+00:00",
+  "duration_seconds": 9.23,
   "config": {
     "config_file": "config/feeds.json",
     "timeout_seconds": 10,
@@ -14,19 +14,19 @@
     "feeds": 38,
     "feeds_ok": 33,
     "feeds_failed": 5,
-    "articles": 646
+    "articles": 647
   },
   "categories": {
-    "world": 128,
     "movies": 42,
     "india": 99,
-    "gaming": 55,
-    "music": 44,
-    "business": 50,
-    "sports": 48,
+    "world": 131,
+    "gaming": 54,
+    "sports": 47,
     "entertainment": 60,
+    "science": 50,
+    "music": 44,
     "tech": 70,
-    "science": 50
+    "business": 50
   },
   "sources": [
     {
@@ -66,7 +66,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 4,
+      "articles": 7,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "category": "sports",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 22,
       "error": null
     },
     {
@@ -276,7 +276,7 @@
       "category": "gaming",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 24,
       "error": null
     },
     {
@@ -469,69 +469,62 @@
     },
     {
       "word": "game",
-      "count": 22
-    },
-    {
-      "word": "december",
-      "count": 20
-    },
-    {
-      "word": "huang",
-      "count": 19
-    },
-    {
-      "word": "jensen",
-      "count": 17
-    },
-    {
-      "word": "nvidia",
-      "count": 17
+      "count": 18
     },
     {
       "word": "years",
-      "count": 16
+      "count": 18
+    },
+    {
+      "word": "december",
+      "count": 15
+    },
+    {
+      "word": "russia",
+      "count": 13
     },
     {
       "word": "series",
       "count": 13
     },
     {
-      "word": "ahead",
+      "word": "huang",
+      "count": 12
+    },
+    {
+      "word": "jensen",
+      "count": 12
+    },
+    {
+      "word": "officially",
+      "count": 12
+    },
+    {
+      "word": "women",
+      "count": 12
+    },
+    {
+      "word": "next",
       "count": 11
     },
     {
-      "word": "film",
+      "word": "world",
       "count": 11
     },
     {
-      "word": "look",
-      "count": 11
-    },
-    {
-      "word": "netflix",
-      "count": 11
-    },
-    {
-      "word": "year",
-      "count": 11
-    },
-    {
-      "word": "congress",
+      "word": "france",
       "count": 10
     },
     {
-      "word": "court",
+      "word": "games",
+      "count": 10
+    },
+    {
+      "word": "home",
       "count": 10
     }
   ],
   "history": [
-    {
-      "last_run": "2026-11-21T03:08:19.299825+00:00",
-      "duration_seconds": 9.5,
-      "feeds_ok": 35,
-      "feeds_failed": 3,
-      "articles": 689
-    },
     {
       "last_run": "2026-11-21T12:30:57.637417+00:00",
       "duration_seconds": 9.23,
@@ -734,6 +727,13 @@
       "feeds_ok": 33,
       "feeds_failed": 5,
       "articles": 646
+    },
+    {
+      "last_run": "2026-12-04T16:54:31.890011+00:00",
+      "duration_seconds": 9.23,
+      "feeds_ok": 33,
+      "feeds_failed": 5,
+      "articles": 647
     }
   ]
 }
