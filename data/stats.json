@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-05T00:52:03.022542+00:00",
-  "duration_seconds": 10.64,
+  "last_run": "2026-12-05T10:33:01.928058+00:00",
+  "duration_seconds": 8.74,
   "config": {
     "config_file": "config/feeds.json",
     "timeout_seconds": 10,
@@ -14,19 +14,19 @@
     "feeds": 38,
     "feeds_ok": 33,
     "feeds_failed": 5,
-    "articles": 650
+    "articles": 646
   },
   "categories": {
     "movies": 42,
-    "entertainment": 60,
-    "india": 100,
-    "world": 133,
-    "music": 45,
     "science": 50,
+    "india": 98,
+    "sports": 46,
+    "world": 134,
+    "entertainment": 60,
+    "business": 48,
     "gaming": 55,
     "tech": 70,
-    "business": 50,
-    "sports": 45
+    "music": 43
   },
   "sources": [
     {
@@ -66,7 +66,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 9,
+      "articles": 10,
       "error": null
     },
     {
@@ -106,7 +106,7 @@
       "category": "india",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 23,
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "category": "business",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 23,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "category": "sports",
       "ok": true,
       "http_status": 200,
-      "articles": 20,
+      "articles": 21,
       "error": null
     },
     {
@@ -306,7 +306,7 @@
       "category": "music",
       "ok": true,
       "http_status": 200,
-      "articles": 25,
+      "articles": 23,
       "error": null
     },
     {
@@ -464,15 +464,15 @@
   ],
   "trending_keywords": [
     {
-      "word": "india",
-      "count": 46
-    },
-    {
-      "word": "game",
-      "count": 18
-    },
-    {
       "word": "trump",
+      "count": 35
+    },
+    {
+      "word": "india",
+      "count": 32
+    },
+    {
+      "word": "huang",
       "count": 18
     },
     {
@@ -480,58 +480,51 @@
       "count": 17
     },
     {
-      "word": "netflix",
-      "count": 16
-    },
-    {
-      "word": "huang",
+      "word": "game",
       "count": 15
-    },
-    {
-      "word": "series",
-      "count": 15
-    },
-    {
-      "word": "spider",
-      "count": 14
     },
     {
       "word": "years",
-      "count": 13
-    },
-    {
-      "word": "court",
-      "count": 12
+      "count": 15
     },
     {
       "word": "jensen",
+      "count": 14
+    },
+    {
+      "word": "world",
+      "count": 14
+    },
+    {
+      "word": "next",
+      "count": 13
+    },
+    {
+      "word": "spider",
       "count": 12
     },
     {
-      "word": "nvidia",
+      "word": "house",
+      "count": 11
+    },
+    {
+      "word": "killed",
+      "count": 11
+    },
+    {
+      "word": "pakistan",
+      "count": 11
+    },
+    {
+      "word": "china",
       "count": 10
     },
     {
-      "word": "reveals",
-      "count": 10
-    },
-    {
-      "word": "russia",
-      "count": 10
-    },
-    {
-      "word": "star",
+      "word": "holiday",
       "count": 10
     }
   ],
   "history": [
-    {
-      "last_run": "2026-11-21T20:28:17.999572+00:00",
-      "duration_seconds": 6.16,
-      "feeds_ok": 33,
-      "feeds_failed": 5,
-      "articles": 641
-    },
     {
       "last_run": "2026-11-22T02:06:53.728563+00:00",
       "duration_seconds": 13.79,
@@ -734,6 +727,13 @@
       "feeds_ok": 33,
       "feeds_failed": 5,
       "articles": 650
+    },
+    {
+      "last_run": "2026-12-05T10:33:01.928058+00:00",
+      "duration_seconds": 8.74,
+      "feeds_ok": 33,
+      "feeds_failed": 5,
+      "articles": 646
     }
   ]
 }
