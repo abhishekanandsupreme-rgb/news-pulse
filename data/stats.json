@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-06T03:09:55.586679+00:00",
-  "duration_seconds": 7.49,
+  "last_run": "2026-12-06T13:16:49.167850+00:00",
+  "duration_seconds": 9.79,
   "config": {
     "config_file": "config/feeds.json",
     "timeout_seconds": 10,
@@ -14,18 +14,18 @@
     "feeds": 38,
     "feeds_ok": 33,
     "feeds_failed": 5,
-    "articles": 641
+    "articles": 643
   },
   "categories": {
-    "india": 97,
-    "movies": 42,
+    "india": 98,
     "gaming": 54,
-    "world": 131,
-    "business": 50,
     "entertainment": 59,
+    "world": 133,
+    "movies": 42,
+    "sports": 46,
     "tech": 70,
+    "business": 50,
     "science": 50,
-    "sports": 47,
     "music": 41
   },
   "sources": [
@@ -36,7 +36,7 @@
       "category": "world",
       "ok": true,
       "http_status": 200,
-      "articles": 23,
+      "articles": 25,
       "error": null
     },
     {
@@ -106,7 +106,7 @@
       "category": "india",
       "ok": true,
       "http_status": 200,
-      "articles": 22,
+      "articles": 23,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "category": "sports",
       "ok": true,
       "http_status": 200,
-      "articles": 22,
+      "articles": 21,
       "error": null
     },
     {
@@ -465,73 +465,66 @@
   "trending_keywords": [
     {
       "word": "india",
-      "count": 30
-    },
-    {
-      "word": "game",
-      "count": 24
-    },
-    {
-      "word": "fortnite",
-      "count": 15
-    },
-    {
-      "word": "trump",
-      "count": 15
+      "count": 34
     },
     {
       "word": "year",
-      "count": 15
-    },
-    {
-      "word": "huang",
-      "count": 14
-    },
-    {
-      "word": "time",
-      "count": 14
-    },
-    {
-      "word": "world",
-      "count": 14
-    },
-    {
-      "word": "hormuz",
-      "count": 13
-    },
-    {
-      "word": "release",
-      "count": 13
+      "count": 24
     },
     {
       "word": "attack",
-      "count": 12
+      "count": 20
     },
     {
-      "word": "fire",
-      "count": 12
+      "word": "game",
+      "count": 18
     },
     {
-      "word": "iran",
-      "count": 12
+      "word": "reveals",
+      "count": 14
+    },
+    {
+      "word": "australia",
+      "count": 13
+    },
+    {
+      "word": "huang",
+      "count": 13
+    },
+    {
+      "word": "world",
+      "count": 13
     },
     {
       "word": "december",
+      "count": 12
+    },
+    {
+      "word": "jensen",
+      "count": 12
+    },
+    {
+      "word": "killed",
+      "count": 12
+    },
+    {
+      "word": "time",
+      "count": 12
+    },
+    {
+      "word": "fortnite",
       "count": 11
     },
     {
-      "word": "series",
+      "word": "pakistan",
+      "count": 11
+    },
+    {
+      "word": "star",
       "count": 11
     }
   ],
   "history": [
-    {
-      "last_run": "2026-11-22T17:45:39.973595+00:00",
-      "duration_seconds": 9.41,
-      "feeds_ok": 33,
-      "feeds_failed": 5,
-      "articles": 643
-    },
     {
       "last_run": "2026-11-22T23:33:04.652923+00:00",
       "duration_seconds": 8.91,
@@ -734,6 +727,13 @@
       "feeds_ok": 33,
       "feeds_failed": 5,
       "articles": 641
+    },
+    {
+      "last_run": "2026-12-06T13:16:49.167850+00:00",
+      "duration_seconds": 9.79,
+      "feeds_ok": 33,
+      "feeds_failed": 5,
+      "articles": 643
     }
   ]
 }
